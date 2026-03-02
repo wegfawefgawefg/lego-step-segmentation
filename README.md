@@ -55,3 +55,7 @@ But directionally, it seems likely that "generalist model can do LEGO" becomes s
 - Oldest source image in this project: **February 1, 2025** (`artifacts/lego_instructions.png`)
 - Original code attempt date: **February 2, 2025** (`src/main.py`)
 - This retrospective and updated segmentation pass: **March 2, 2026**
+
+## Untitled2
+
+![Untitled2](./Untitled2.png)
